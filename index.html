@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Фокус — простой список задач с сохранением в браузере."><title>Фокус — список задач</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body><main class="app">
+<header><a class="brand" href="./"><span class="logo" aria-hidden="true">✓</span> фокус<span class="brand-dot">.</span></a><span class="badge">Меньше шума. Больше дела.</span></header>
+<section class="intro"><p class="eyebrow">ВАШ ЛИЧНЫЙ СПИСОК</p><h1>Освободите мысли.<br><span>Начните с одной задачи.</span></h1><p class="subtitle">Запишите важное и двигайтесь в своём темпе.</p></section>
+<section class="panel" aria-label="Список задач">
+<div class="panel-heading"><h2>Мои задачи</h2><span id="counter">0 осталось</span></div>
+<form id="task-form"><label class="sr-only" for="task-input">Новая задача</label><input id="task-input" maxlength="300" placeholder="Что нужно сделать?" autocomplete="off" required><button class="add" type="submit"><span aria-hidden="true">+</span> Добавить</button></form>
+<div class="toolbar"><div class="filters" role="group" aria-label="Фильтр задач"><button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="active" aria-pressed="false">Активные</button><button type="button" data-filter="completed" aria-pressed="false">Выполненные</button></div><span id="progress-label">0 из 0</span></div>
+<div class="progress" role="progressbar" aria-label="Выполнение задач" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div><ul id="task-list"></ul>
+<div id="empty"><div class="empty-icon" aria-hidden="true">✓</div><h3 id="empty-title">Здесь начинается порядок</h3><p id="empty-description">Добавьте первую задачу — и освободите для неё место в дне.</p></div><p id="status" role="status" aria-live="polite"></p>
+</section><footer><span aria-hidden="true">◈</span> Задачи сохраняются в этом браузере<span class="footer-note">Один шаг за другим.</span></footer>
+</main></body></html>
